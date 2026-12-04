@@ -5,20 +5,20 @@ Codename: ios
 Architectures: iphoneos-arm64
 Components: main
 Description: Personal iOS Tweak Repository
-Date: Fri, 04 Dec 2026 13:16:56 +0000
+Date: Fri, 04 Dec 2026 13:57:24 +0000
 MD5Sum:
- 7a2107d5a767b5f83f91acb44834daaa            12231 Packages
- 3cacdda016bd1d1814cbebcbe032c14d             4497 Packages.gz
- b7e7fc810c8fe562eeab102a63546518              210 Release
+ 2b7838cf8ddf2d3e46f6dc44f9a85630            12922 Packages
+ 5503e943d4b5f5d384d6637830ba4a68             4772 Packages.gz
+ c92e27b1ae873179103cd9c72739e9ca              210 Release
 SHA1:
- ab488691ecc418dd69ef7328c7712fb92245bc13            12231 Packages
- 49b54508cdef990067feb952b4cf1cb1be65ac56             4497 Packages.gz
- 601201afa67b7cb7acde951651da911fba7e842f              210 Release
+ ef555966c499c5ef8063c253184d01036f8b347d            12922 Packages
+ 151f382e10c9d9bad2ffdc5181c04ff7943f3881             4772 Packages.gz
+ c79b5a6f941658820b97ded2c41b7dddebc0302b              210 Release
 SHA256:
- e9a9db3fd93317951f9b0c4186f2b47753dfbbd90a376e58a288f60acc617b2f            12231 Packages
- 77a9293f5b5d019d925eb0c00f2457e75697bac9e77d4cacc8f60a8c8b40248f             4497 Packages.gz
- c64cf939a3c653f6d5d80417b27b5a25b6def1c6640dc1ede5f583960b3e513d              210 Release
+ 44ac1eb28d248785ef3df6ecf48b7f06549d7c72065346363ed999284f807a1c            12922 Packages
+ e84ebc7ded61c6164b9f88e473bf42a648e60c204e3a2f8e39c34e36ea589e4d             4772 Packages.gz
+ f204c9a0b37ebae06053584715f66d46bce016f93257e0986d69f50d44ec00ad              210 Release
 SHA512:
- d158b88bcf1f8777bbcc4a633d1664445dbad767c94d9c4a32b6788140f6eecb840407e974c88b9474bcd4c458e510ab5a7a56347203a981b886b3e9cc8599ab            12231 Packages
- 4e7d9f45f62907740d69d7a12778332906e000af1c7e72cf0baa67109d426073ee93c90599973ebfa91350b803738b03acdbb4c2664dbdf99ce3f6144a4ee149             4497 Packages.gz
- ac4451591b773e5e86056a495493389dbce1236bfdaf716fdb2cb1686614d44db784c897ef33b2af18cff3c894cad60c9424baac5d6befab32ad43a0fb94f9d9              210 Release
+ 5ebebc6c17efefc9c299ea861b8c1f88c48229a083354c0fe6fd765baf00e5330726b534be2a252e71ec3f7906a287f95ee00bb5a59f8cf088bbeecd0db5274e            12922 Packages
+ c0f368ec24092ca03a67e2db4c5e652924f08b233e879745a944f61d2468e99fdd6a9df8f4c2663b349cf4950ee00cde6f60e319b3546993520dbf41ebe4bfdb             4772 Packages.gz
+ 2235811619f3459431aa5453c5dcc47f7491d645f0641437e492f1d17be132e806367e33513436c73b30ff74a122455270d154bf0e4c62f658de8e1d42a37939              210 Release

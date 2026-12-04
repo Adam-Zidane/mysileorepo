@@ -66,6 +66,22 @@ Icon: https://jtisvn.github.io/sectionIcons/DynamicPill.png
 Name: Dynamic Pill(Rootless)
 Sileodepiction: https://jtisvn.github.io/sileodepictions/DynamicPill.json
 
+Package: com.nounsupported.tweak
+Version: 0.3.5
+Architecture: iphoneos-arm64
+Maintainer: Zidane Adam
+Installed-Size: 172
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./com.nounsupported.tweak_0.3.5_iphoneos-arm64.deb
+Size: 12680
+MD5sum: 09a056cc503c7c5bf774cb3bf4548a2c
+SHA1: 079cb2807e1623099c128df1f4a50c3e7760354e
+SHA256: 0a8cf1ec30f62d39483dd32acee3243db99207ace5808d2ccd997f2bcbbef636
+Section: Tweaks
+Description: Fixes "unsupported" charging cable handling in SpringBoard and hides the accessory / unlock prompts, with a power diagnostics log, one buzz for stable charging and two buzzes when the cable drops or touches without power
+Author: Zidane Adam
+Name: NoUnsupported
+
 Package: com.rain.rainmhz
 Version: 6.13.0-1
 Architecture: iphoneos-arm64
@@ -104,6 +120,21 @@ Name: ScaleFix
 
 Package: com.supremeinspirit.hipcharge
 Version: 1.6.1
+Architecture: iphoneos-arm64
+Maintainer: supremeinspirit
+Depends: firmware (>= 15.0)
+Filename: ./com.supremeinspirit.hipcharge_1.6.1_iphoneos-arm64.deb
+Size: 16280
+MD5sum: 8a4257f25dcb5c8dc56f55cc6b89d39d
+SHA1: 11c6800ded767017aa45bc323614210ff6056c8a
+SHA256: 64c0a46df20941581485d259ba51798832bb1947e35ed6e48bc9c0d3c81666df
+Section: Tweaks
+Description: Enables Simulate HIP while charging, disables it when unplugged.
+Author: supremeinspirit
+Name: HIPCharge
+
+Package: com.supremeinspirit.hipcharge
+Version: 1.6.1
 Architecture: iphoneos-arm64e
 Maintainer: supremeinspirit
 Pre-Depends: rootless-compat(>= 0.9)
@@ -113,21 +144,6 @@ Size: 17696
 MD5sum: a5e8497ade45e2b67ea0fe85a56104ff
 SHA1: 2780ce78560201ec037193f7be4a37d1f163e229
 SHA256: f0b7656b784ca58c47cd51158945e91c62a482ad55bc9325e2ee6aa647dcecb8
-Section: Tweaks
-Description: Enables Simulate HIP while charging, disables it when unplugged.
-Author: supremeinspirit
-Name: HIPCharge
-
-Package: com.supremeinspirit.hipcharge
-Version: 1.6.1
-Architecture: iphoneos-arm64
-Maintainer: supremeinspirit
-Depends: firmware (>= 15.0)
-Filename: ./com.supremeinspirit.hipcharge_1.6.1_iphoneos-arm64.deb
-Size: 16280
-MD5sum: 8a4257f25dcb5c8dc56f55cc6b89d39d
-SHA1: 11c6800ded767017aa45bc323614210ff6056c8a
-SHA256: 64c0a46df20941581485d259ba51798832bb1947e35ed6e48bc9c0d3c81666df
 Section: Tweaks
 Description: Enables Simulate HIP while charging, disables it when unplugged.
 Author: supremeinspirit
