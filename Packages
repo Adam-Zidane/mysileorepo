@@ -82,6 +82,23 @@ Description: Fixes "unsupported" charging cable handling in SpringBoard and hide
 Author: Zidane Adam
 Name: NoUnsupported
 
+Package: com.nounsupported.tweak
+Version: 0.3.5
+Architecture: iphoneos-arm64e
+Maintainer: Zidane Adam
+Installed-Size: 172
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: ./com.nounsupported.tweak_0.3.5_iphoneos-arm64e.deb
+Size: 16966
+MD5sum: 9f7c68cba003a463223352315921b8f4
+SHA1: f2e50471ea5c32f0cf0c58a09469f8d2f08b77a9
+SHA256: abf97dc7833d5ba3d07624e67885bc16ea5e64813cc71ddc6d7fda5630e18248
+Section: Tweaks
+Description: Fixes "unsupported" charging cable handling in SpringBoard and hides the accessory / unlock prompts, with a power diagnostics log, one buzz for stable charging and two buzzes when the cable drops or touches without power
+Author: Zidane Adam
+Name: NoUnsupported
+
 Package: com.rain.rainmhz
 Version: 6.13.0-1
 Architecture: iphoneos-arm64
