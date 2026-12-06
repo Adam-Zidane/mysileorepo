@@ -66,6 +66,22 @@ Icon: https://jtisvn.github.io/sectionIcons/DynamicPill.png
 Name: Dynamic Pill(Rootless)
 Sileodepiction: https://jtisvn.github.io/sileodepictions/DynamicPill.json
 
+Package: com.nekojb.dynamicislandpill
+Version: 2.0.0-za
+Architecture: iphoneos-arm64
+Maintainer: Zidane Adam
+Installed-Size: 1036
+Depends: ldid, mobilesubstrate, preferenceloader, firmware (>= 14.0), firmware (<< 16.0)
+Filename: ./com.zidaneadam.dynamicislandpro_2.0.0-za_iphoneos-arm64.deb
+Size: 217142
+MD5sum: d69234cbccf387232ebd6fc6118b71e3
+SHA1: 404afc65829569a6a28acca0bc638f98d5ff09ed
+SHA256: 6b7133ac9bda8e25a49173f6dab7b16af6ffd49f2302efb87d46202b6a09f0ac
+Section: Tweaks
+Description: The most realistic 1:1 Dynamic Island experience for iOS 15. Ultra-smooth animations, authentic pill behavior, advanced unlock styles, music, timer, recording and notification integration. Modern, original, and pixel-perfect.
+Author: Zidane Adam
+Name: Dynamic Island Pro (Rootless)
+
 Package: com.nounsupported.tweak
 Version: 0.3.5
 Architecture: iphoneos-arm64
@@ -181,6 +197,24 @@ SHA1: 6d568f98cb10d1a3911e46cd4fd0ebfbbf126a11
 SHA256: a488f86c217515b78a20e0caaadf7d36d706e0d7489fab934d9b2dbb10c1781b
 Section: Tweaks
 Description: Little12 + TradingViewFix 1.0.4 dalam satu paket (TradingView full view tanpa gap)
+Author: Zidane Adam (TradingViewFix); Ryan Nair (Little12)
+Name: Zidane Modern iOS Pack
+
+Package: com.zidaneadam.modernios
+Version: 1.0.4
+Architecture: iphoneos-arm64
+Maintainer: Zidane Adam
+Depends: ldid, mobilesubstrate, preferenceloader, firmware (>= 14.0)
+Conflicts: com.jtis.little12, com.blu-tek.27status, com.local.tradingviewfix, com.hius.gesturesi11, com.hius.halfipad, com.vitataf.homegesture, com.ioscreatix.littlex, com.duraidabdul.neptune
+Replaces: com.jtis.little12, com.blu-tek.27status, com.local.tradingviewfix, com.binksalex.fluidify, com.hius.halfipad, com.vitataf.homegesture, com.ioscreatix.littlex, com.ryannair05.little11
+Provides: com.hius.gesturesi11, com.hius.halfipad, com.vitataf.homegesture, com.ioscreatix.littlex, com.ryannair05.little11
+Filename: ./com.zidaneadam.modernios_1.0.4_iphoneos-arm64.deb
+Size: 230692
+MD5sum: 7045a9d3cad532ce71b2732fda798eb2
+SHA1: 6309292b9879b58d36dd5ce1a7ecce3ea4fa7b2d
+SHA256: 27913dfd264fced1110544f23df0957e72fe38762b5f56600879600126d9a867
+Section: Tweaks
+Description: Little12 + TradingViewFix. Status bar default: iPhone 18 Pro Max tanpa Dynamic Island (jam kiri, ikon kanan, persen baterai, tanpa pill tengah).
 Author: Zidane Adam (TradingViewFix); Ryan Nair (Little12)
 Name: Zidane Modern iOS Pack
 
